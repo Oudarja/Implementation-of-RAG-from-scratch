@@ -46,6 +46,7 @@ def main():
     print(f"📊 Evaluating using questions from: {eval_path}")
     with open(eval_path, "r") as file:
         sample_questions = json.load(file)
+    
     pipeline.evaluate(sample_questions)
 
     # ✅ Example query (if you want)

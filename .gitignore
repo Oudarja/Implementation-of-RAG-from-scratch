@@ -9,3 +9,5 @@ __pycache__/
 # Optional: logs, temp files
 *.log
 *.tmp
+
+.env
